@@ -22,7 +22,7 @@ function CategoryCard() {
 
   // Fetch all products once
   useEffect(() => {
-    fetch("https://project-ishara.vercel.app/api/products")
+    fetch("https://ishara-backend-two.vercel.app/api/products")
       .then((res) => {
         if (!res.ok) throw new Error("Failed to fetch");
         return res.json();
