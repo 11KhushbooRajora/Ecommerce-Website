@@ -29,7 +29,7 @@ const Navbar = ({ setSearchResults, setIsSearching, setSearchQuery }) => {
 
       try {
         const res = await fetch(
-          `https://project-ishara.vercel.app/api/products?search=${encodeURIComponent(
+          `https://ishara-backend-two.vercel.app/api/products?search=${encodeURIComponent(
             searchValue
           )}`
         );
